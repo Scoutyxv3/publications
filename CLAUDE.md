@@ -9,7 +9,7 @@ Ce dépôt est PUBLIC (il héberge les images des posts) : n'y écrire aucune in
 | Tâche | Qui | Modèle |
 |---|---|---|
 | Veille (questions télépilotes, actus DGAC/EASA, concurrents) | sous-agent `veille-telepilotes` → `veille/AAAA-MM-JJ.md` | Haiku |
-| Stats de la semaine | sous-agent `stats-metricool` → `stats/AAAA-MM-JJ.csv` | Haiku |
+| Stats de la semaine | sous-agent `stats-metricool` → `/mnt/project-files/stats/AAAA-MM-JJ.csv` (privé, hors dépôt) | Haiku |
 | Déclinaison LinkedIn/Facebook d'un post validé | sous-agent `declinaison-posts` : `posts/valides/` → `posts/declines/` | Sonnet |
 | Ligne éditoriale, calendrier, textes principaux, script vidéo pub, tout contenu réglementaire (catégories A1/A2/A3, STS, zones) | agent principal | Opus |
 

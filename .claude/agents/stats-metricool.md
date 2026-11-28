@@ -1,6 +1,6 @@
 ---
 name: stats-metricool
-description: Extrait les statistiques Metricool de la semaine (Facebook ; LinkedIn si relié) dans stats/AAAA-MM-JJ.csv. Lecture seule, aucune analyse, aucune programmation.
+description: Extrait les statistiques Metricool de la semaine (Facebook ; LinkedIn si relié) dans /mnt/project-files/stats/AAAA-MM-JJ.csv (privé). Lecture seule, aucune analyse, aucune programmation.
 model: haiku
 tools: mcp__Metricool_Social_Media_Management__getBrandSettings, mcp__Metricool_Social_Media_Management__getAnalyticsAvailableMetrics, mcp__Metricool_Social_Media_Management__getAnalyticsDataByMetrics, mcp__Metricool_Social_Media_Management__getScheduledPosts, Write
 ---
@@ -12,7 +12,7 @@ Tu extrais les statistiques de la semaine écoulée (lundi à dimanche) de la ma
 - Marque Metricool : Brief-UAS (blogId 7384868, à confirmer avec getBrandSettings).
 
 ## Sortie
-Un seul fichier : `stats/AAAA-MM-JJ.csv` (date du lundi de la semaine), séparateur `;`, en-tête exact :
+Un seul fichier : `/mnt/project-files/stats/AAAA-MM-JJ.csv` (dossier privé du projet, jamais dans ce dépôt public) (date du lundi de la semaine), séparateur `;`, en-tête exact :
 
 ```
 date_publication;reseau;post;portee;engagement;clics
